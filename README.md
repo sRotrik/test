@@ -154,9 +154,6 @@ Add new categories in `src/data.json`:
 - Safari (latest)
 - Edge (latest)
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## Contributing
 
